@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+*{
+	box-sizing: border-box;
+}
+
+body{
+margin: 0;
+padding: 0;
+border: 0;
+font-family: 'Lato', sans-serif;
+}
+
+header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px;
+}
+
+.logo img{
+	max-width: 270px;
+	margin-left: 20px;
+}
+
+.redes{
+	display: flex;
+}
+.redes a img{
+	max-width: 50px;
+	margin-top: 5px;
+	margin-right: 20px;
+}
+
+
+.menu1{
+	display: flex;
+	justify-content: flex-end;
+	background-color: #a98650;
+	margin-bottom: 5px;
+}
+
+.item1{
+  padding: 10px;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: 600“;
+  cursor: pointer;
+  color: #000000;	
+  background-color: #a98650;
+  border:2px solid #232020;
+}
+
+.item1:hover{
+  color: #a98650;	
+  background-color: #FFFFFF;
+  border:2px solid #FFFFFF;
+  border-bottom: 2px solid #000000;
+  transition: 2s;
+
+}
+
+#agenda{
+	display: flex;
+
+}
+
+.cita{
+	background-image: url('../img/fondo1.jpg.png');
+	flex-basis: 70%;
+	padding: 30px;
+}
+
+.cita h1{
+	color:#a98650 ;
+	text-shadow: 2px 2px 2px #191919;
+	font-size: 32px;
+}
+
+.btn-morado {font-weight: bold;
+  padding: 0.5rem 1em;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #FFFFFF;
+  background-color: #a98650;
+  border-color: #000000;
+ }
+.btn-morado:hover {
+  color:#a98650;	
+  background-color: #FFFFFF;
+  border:2px dashed #a98650;
+}
+
+.promocion{
+	text-align: center;
+	background-color: #ecd9bc;
+	flex-basis: 30%;
+	padding: 30px;
+}
+
+.promocion h1{
+	color: #FFFFFF;
+	text-shadow: 2px 2px 2px #191919;
+	font-size: 32px;
+}
+.promocion img{
+	border-radius: 100%;
+	border: 7px solid #FFFFFF;
+}
+.separador{
+	text-align: center;
+	color: #a98650;
+	text-shadow: 2px 2px 2px #000000;
+	font-size: 32px;
+}
+
+
+#features{
+	display: flex;
+	justify-content: space-around;
+	max-width: 100%;
+	width: 100%;
+}
+.servicio{
+	text-align: center;
+	box-shadow: 2px 2px 2px #000000;
+	margin: 10px;
+	padding: 20px;
+}
+
+.servicio img{
+	max-width: 200px;
+}
+
+.servicio h3{
+	color: #a98650;
+
+}
+
+footer{
+	
+	background-color: #191919;
+
+}
+
+.footc{
+	display: flex;
+	justify-content: space-around;
+	
+	padding: 20px;
+}
+
+.foot{
+	color: #FFFFFF;
+}
+
+.foot img{
+	max-width: 100px;
+	width: 100%;
+}
+
+
+
+
+/*Equipo*/
+
+#nosotros{
+	display: flex;
+	align-items: stretch;
+	background-image: url('../img/fondo1.jpg.png');
+}
+
+.acercade{
+flex-basis: 70%;
+padding: 20px 30px;
+text-align: justify;
+background-color: #e7be808c;
+font-weight: 600;
+}
+
+.acercade h1{
+	color: #FFFFFF;
+	text-shadow: 2px 2px 2px #191919;
+	font-size: 32px;
+}
+
+.veterinaria{
+	flex-basis: 30%;
+}
+
+#equipo{
+	display: flex;
+	justify-content: space-around;
+	max-width: 100%;
+	width: 100%;
+	align-items: stretch;
+}
+.veterinario{
+	text-align: center;
+	margin: 10px;
+	padding: 20px;
+}
+
+.veterinario img{
+	max-width: 150px;
+	border-radius: 100%;
+}
+
+.veterinario h3{
+	color: #a98650;
+}
+.especialidad{
+	color: #191919;
+	font-size: 17px;
+}
+
+#sabiasque{
+	display: flex;
+	align-items: stretch;
+}
+#sabiasque1{
+	display: flex;
+	flex-direction: row-reverse;
+	align-items: stretch;
+}
+.perrito{
+flex-basis: 20%;
+padding: 20px 30px;
+width: 150px;
+}
+
+.texto{
+	flex-basis: 80%;
+	text-align: justify;
+	padding: 30px;
+}
+
+.texto h1{
+	color: #a98650;
+	text-shadow: 2px 2px 2px #191919;
+	font-size: 48px;
+	padding: 0px;
+}
+
+
+#servicios1 img{
+width: 100%;
+}
+
+
+#ourservices{
+	display: flex;
+	justify-content: space-between;
+	padding: 20px;
+}
+
+.servicio1{
+	flex-basis: 50%;
+	display: flex;
+	text-align: justify;
+	align-items: center;
+}
+.servicio1 img{
+	max-width: 128px;
+	margin-right: 20px;
+}
+
+
+#revista{
+	display: flex;
+	margin-bottom: 10px;
+}
+
+
+.boton{
+	text-align: center;
+	flex-basis: 30%;
+}
+
+.boton img{
+	max-width: 300px;
+}
+
+.btexto{
+	flex-basis: 70%;
+}
+
+
+.btexto h1{
+	color: #a98650;
+	text-shadow: 2px 2px 2px #000000;
+	font-size: 48px;
+	padding: 0px;
+}
+
+
+
+#contacto{
+	display: flex;
+	background-color: #EAEAEA;
+	padding: 30px;
+}
+
+.mapa{
+flex-basis: 40%;
+text-align: center;
+}
+.infoc{
+	flex-basis: 60%;
+}
+.mapa iframe{
+	border-radius: 50%;
+}
